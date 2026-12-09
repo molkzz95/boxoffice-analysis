@@ -20,7 +20,9 @@
 
 ```text
 ├── data/raw/               # 수집한 CSV (저장소에는 미포함)
-├── notebooks/              # 데이터 수집 과정, 분석 노트북
+├── notebooks/
+│   ├── 01_데이터_수집.ipynb    # 씨네21 스크래핑, KOBIS API 수집 과정
+│   └── 02_영화_시장_분석.ipynb # 전처리, 분석, 관객수 예측
 ├── src/
 │   ├── cine21_collect.py   # 씨네21 스크래핑
 │   └── kobis_collect.py    # KOBIS API 수집
@@ -36,6 +38,6 @@ Python 3.12.10, macOS에서 작성했습니다. 다른 운영체제에서는 한
 2. `.env.example`을 복사해 `.env`를 만들고 [KOBIS 오픈API](https://www.kobis.or.kr/kobisopenapi) 인증키를 넣는다.
 3. `python src/cine21_collect.py`와 `python src/kobis_collect.py`를 실행한다.
 4. KOBIS는 하루 호출 한도(3,000회) 때문에 두 기간으로 나눠 수집한다. `kobis_collect.py` 위쪽의 기간을 바꿔 다른 날 한 번 더 실행한다.
-5. `notebooks/`의 분석 노트북을 실행한다.
+5. `notebooks/02_영화_시장_분석.ipynb`를 실행한다.
 
 씨네21 박스오피스는 수집 시점에 따라 바뀌므로 결과가 달라질 수 있습니다.

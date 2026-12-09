@@ -20,3 +20,5 @@ data/raw/*
 Thumbs.db
 .vscode/
 .idea/
+# 코드잇 모범답안 (공개하지 않음)
+*모범답안*
